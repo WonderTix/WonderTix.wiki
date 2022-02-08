@@ -1,4 +1,4 @@
-# Query Builder Documentation (in progress)
+(in progress)
 
 ## Enable usage on endpoints
 In order to use the query builder, you must include the function `buildQuery()` and the type `QueryAttr`.  
