@@ -13,9 +13,11 @@ The function takes 2 arguments. The name of the table to be queried as a string,
 
 ### The fields available currently to use are `fields`, `filters`, and `sort`.
 
+Note: only $eq is currently supported on the main branch
+
 | Operator | Description |
 | -------- | ----------- |
-| $eq      | =           | only this one currently supported on main branch
+| $eq      | =           |
 | $lt      | <           |
 | $lte     | <=          |
 | $gt      | >           |
