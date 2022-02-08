@@ -1,15 +1,11 @@
 (in progress)
 
-## Enable usage on endpoints
-In order to use the query builder, you must include the function `buildQuery()` and the type `QueryAttr`.  
+## Writing Queries
 
-Example:  
-```import { buildQuery, QueryAttr } from <path to query-builder.ts>```
+An easy way to write queries is using `qs`.  
+Include this in your file: `import qs from 'qs';`  
 
-### buildQuery()
-The function takes 2 arguments. The name of the table to be queried as a string, and a QueryAttr object.
 
-## How to query
 
 ### The fields available currently to use are `fields`, `filters`, and `sort`.
 
