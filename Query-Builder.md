@@ -15,7 +15,7 @@ The function takes 2 arguments. The name of the table to be queried as a string,
 
 | Operator | Description |
 | -------- | ----------- |
-| $eq      | =           |
+| $eq      | =           | only this one currently supported on main branch
 | $lt      | <           |
 | $lte     | <=          |
 | $gt      | >           |
