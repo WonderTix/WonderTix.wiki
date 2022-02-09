@@ -37,7 +37,7 @@ const query = qs.stringify(
     }
 );
 
-/* query === filters[custname][$eq]=John%20Doe */
+/* query === 'filters[custname][$eq]=John%20Doe' */
 ```
 
 ### Sorting
@@ -63,5 +63,5 @@ const query = qs.stringify(
     }
 );
 
-/* query === sort[id]=asc */
+/* query === 'sort[id]=asc' */
 ```
