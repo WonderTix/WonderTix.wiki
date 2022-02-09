@@ -13,3 +13,55 @@ Note: only $eq is currently supported on the main branch
 | $gt      | >           |
 | $gte     | >=          |
 
+
+#### Find contacts with the name 'John Doe'.
+
+The endpoint we want would be  
+`/api/contacts?filters[custname][$eq]=John Doe`  
+
+Alternatively you can generate the parameter string (the part after the '?') using the method below.  
+
+```
+import qs from 'qs';
+
+const query = qs.stringify(
+    {
+        filters: {
+            custname: {
+                $eq: 'John Doe'
+            }
+        }
+    },
+    {
+        encodeValuesOnly: true,
+    }
+);
+
+/* query === filters[custname][$eq]=John%20Doe */
+```
+
+### Sorting
+
+Sorting can be done ascending (asc) or descending (desc).
+
+#### Sort contacts by id ascending
+The endpoint we want for this query would be  
+`/api/contacts?sort[id]=asc`
+
+Using qs
+```
+import qs from 'qs';
+
+const query = qs.stringify(
+    {
+        sort: {
+            id: 'asc'
+        }
+    },
+    {
+        encodeValuesOnly: true,
+    }
+);
+
+/* query === sort[id]=asc */
+```
