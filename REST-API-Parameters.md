@@ -1,6 +1,12 @@
 (in progress)
 
 ## Writing Queries
+
+If using more than one parameter, separate them by an `&`. Any combination of parameters can be used in any order.  
+  
+For example:  
+`/api/contacts?sort[custname]=desc&filters[vip][$eq]=true&filters[id][$gt]=5`
+
 ### Filtering
 
 Note: only $eq is currently supported on the main branch
@@ -68,3 +74,23 @@ const query = qs.stringify(
 
 ### Choosing fields
 If necessary, you can also query specific fields in a table instead of all of them.
+
+#### Return id, custname, and vip status from contacts.
+The endpoint to get this would be  
+`/api/contacts?fields[0]=id&fields[1]=custname&fields[2]=vip`
+
+Or using qs
+```
+import qs from 'qs';
+
+const query = qs.stringify(
+    {
+        fields: ['id', 'custname', 'vip']
+    },
+    {
+        encodeValuesOnly: true,
+    }
+);
+
+/* query === 'fields[0]=id&fields[1]=custname&fields[2]=vip' */
+```
