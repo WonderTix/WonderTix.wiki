@@ -65,3 +65,6 @@ const query = qs.stringify(
 
 /* query === 'sort[id]=asc' */
 ```
+
+### Choosing fields
+If necessary, you can also query specific fields in a table instead of all of them.
