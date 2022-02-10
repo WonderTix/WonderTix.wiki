@@ -1,8 +1,6 @@
 (in progress)
 
-## Writing Queries
-
-### Filtering
+## Filtering
 
 Note: only $eq is currently supported on the main branch
 
@@ -15,7 +13,7 @@ Note: only $eq is currently supported on the main branch
 | $gte     | >=          |
 
 
-#### Find contacts with the name 'John Doe'.
+### Find contacts with the name 'John Doe'.
 
 The endpoint we want would be  
 `/api/contacts?filters[custname][$eq]=John Doe`  
@@ -41,7 +39,7 @@ const query = qs.stringify(
 /* query === 'filters[custname][$eq]=John%20Doe' */
 ```
 
-### Sorting
+## Sorting
 
 Sorting can be done ascending (asc) or descending (desc).
 
@@ -67,10 +65,10 @@ const query = qs.stringify(
 /* query === 'sort[id]=asc' */
 ```
 
-### Choosing fields
+## Choosing fields
 If necessary, you can also query specific fields in a table instead of all of them.
 
-#### Return id, custname, and vip status from contacts.
+### Return id, custname, and vip status from contacts.
 The endpoint to get this would be  
 `/api/contacts?fields[0]=id&fields[1]=custname&fields[2]=vip`
 
@@ -90,7 +88,7 @@ const query = qs.stringify(
 /* query === 'fields[0]=id&fields[1]=custname&fields[2]=vip' */
 ```
 
-### Using multiple parameters
+## Using multiple parameters
 If using more than one parameter, separate them by an `&`. Any combination of parameters can be used in any order.  
   
 For example:  
