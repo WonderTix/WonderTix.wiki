@@ -2,7 +2,7 @@
 
 ## Filtering
 
-Note: only $eq is currently supported on the main branch
+> **Note: only $eq is currently supported on the main branch**
 
 | Operator | Description |
 | -------- | ----------- |
