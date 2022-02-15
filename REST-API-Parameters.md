@@ -11,6 +11,7 @@
 | $gte         | >=          |
 | $startsWith  | Starts with |
 | $endsWith    | Ends with   |
+| $contains.   | Contains    |
 
 
 ### Find contacts with the name 'John Doe'.
