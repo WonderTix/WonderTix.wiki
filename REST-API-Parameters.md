@@ -2,15 +2,15 @@
 
 ## Filtering
 
-> **Note: only $eq is currently supported on the main branch**
-
-| Operator | Description |
-| -------- | ----------- |
-| $eq      | =           |
-| $lt      | <           |
-| $lte     | <=          |
-| $gt      | >           |
-| $gte     | >=          |
+| Operator     | Description |
+| ------------ | ----------- |
+| $eq          | =           |
+| $lt          | <           |
+| $lte         | <=          |
+| $gt          | >           |
+| $gte         | >=          |
+| $startsWith  | Starts with |
+| $endsWith    | Ends with   |
 
 
 ### Find contacts with the name 'John Doe'.
